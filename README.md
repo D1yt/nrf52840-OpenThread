@@ -58,7 +58,7 @@ If you prefer using the command-line tool, **nrfjprog** (part of the [nRF Comman
 
 #### Using nrfutil
 
-If you prefer using the command-line tool, **nrfutil** (part of the [nRF Command Line Tools](https://www.nordicsemi.com/Software-and-Tools/Development-Tools/nRF-Command-Line-Tools)) can also flash the USB firmware. **nrfutil** replaces the archived **nrfjprog** CLI.
+If you prefer using the command-line tool, **[nrfutil](https://www.nordicsemi.com/Products/Development-tools/nRF-Util)** can also flash the USB firmware. **nrfutil** replaces the archived **nrfjprog** CLI.
 
 1. Put the nRF52840 dongle into **program mode**:
    - Insert the dongle into a USB port.
